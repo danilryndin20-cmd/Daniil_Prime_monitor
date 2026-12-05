@@ -17,6 +17,9 @@ secrets/
 *.xlsx
 *.db
 *.sqlite3
+*.sqlite
+*.duckdb
+logs/
 data/
 данные/
 

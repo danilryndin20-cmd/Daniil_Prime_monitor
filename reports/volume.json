@@ -1,0 +1,371 @@
+{
+ "measured_at": "2026-12-05T11:31:48+00:00",
+ "periods": [
+  {
+   "period": "1 дн.",
+   "first": "2025-04-30",
+   "last": "2025-04-30",
+   "results": [
+    {
+     "db": "postgres",
+     "first": "2025-04-30",
+     "last": "2025-04-30",
+     "repeats": 5,
+     "rows": 1,
+     "warmup_rows": 1,
+     "times_ms": [
+      520.3,
+      510.9,
+      425.4,
+      429.8,
+      981.0
+     ],
+     "median_ms": 510.9,
+     "ping_ms": [
+      525.5,
+      503.2,
+      420.5,
+      410.7,
+      611.7
+     ],
+     "ping_median_ms": 503.2,
+     "peak_mib": 108.7,
+     "attempts_total": 4256,
+     "revenue_kopecks_total": 111055300
+    },
+    {
+     "db": "clickhouse",
+     "first": "2025-04-30",
+     "last": "2025-04-30",
+     "repeats": 5,
+     "rows": 1,
+     "warmup_rows": 1,
+     "times_ms": [
+      447.6,
+      429.8,
+      441.1,
+      430.8,
+      460.8
+     ],
+     "median_ms": 441.1,
+     "ping_ms": [
+      445.1,
+      430.5,
+      466.4,
+      459.7,
+      431.1
+     ],
+     "ping_median_ms": 445.1,
+     "peak_mib": 102.7,
+     "attempts_total": 4256,
+     "revenue_kopecks_total": 111055300
+    }
+   ]
+  },
+  {
+   "period": "7 дн.",
+   "first": "2025-04-30",
+   "last": "2025-05-06",
+   "results": [
+    {
+     "db": "postgres",
+     "first": "2025-04-30",
+     "last": "2025-05-06",
+     "repeats": 5,
+     "rows": 7,
+     "warmup_rows": 7,
+     "times_ms": [
+      466.5,
+      509.7,
+      460.7,
+      562.5,
+      953.6
+     ],
+     "median_ms": 509.7,
+     "ping_ms": [
+      486.1,
+      417.7,
+      413.8,
+      419.6,
+      403.4
+     ],
+     "ping_median_ms": 417.7,
+     "peak_mib": 108.6,
+     "attempts_total": 29570,
+     "revenue_kopecks_total": 775938700
+    },
+    {
+     "db": "clickhouse",
+     "first": "2025-04-30",
+     "last": "2025-05-06",
+     "repeats": 5,
+     "rows": 7,
+     "warmup_rows": 7,
+     "times_ms": [
+      509.6,
+      514.7,
+      419.9,
+      499.3,
+      427.8
+     ],
+     "median_ms": 499.3,
+     "ping_ms": [
+      493.7,
+      460.8,
+      461.5,
+      431.0,
+      415.7
+     ],
+     "ping_median_ms": 460.8,
+     "peak_mib": 102.6,
+     "attempts_total": 29570,
+     "revenue_kopecks_total": 775938700
+    }
+   ]
+  },
+  {
+   "period": "30 дн.",
+   "first": "2025-04-30",
+   "last": "2025-05-29",
+   "results": [
+    {
+     "db": "postgres",
+     "first": "2025-04-30",
+     "last": "2025-05-29",
+     "repeats": 5,
+     "rows": 30,
+     "warmup_rows": 30,
+     "times_ms": [
+      571.8,
+      609.5,
+      600.8,
+      783.7,
+      964.8
+     ],
+     "median_ms": 609.5,
+     "ping_ms": [
+      407.3,
+      413.3,
+      392.9,
+      394.6,
+      388.5
+     ],
+     "ping_median_ms": 394.6,
+     "peak_mib": 108.5,
+     "attempts_total": 129493,
+     "revenue_kopecks_total": 3397702100
+    },
+    {
+     "db": "clickhouse",
+     "first": "2025-04-30",
+     "last": "2025-05-29",
+     "repeats": 5,
+     "rows": 30,
+     "warmup_rows": 30,
+     "times_ms": [
+      444.9,
+      458.7,
+      437.4,
+      500.9,
+      454.2
+     ],
+     "median_ms": 454.2,
+     "ping_ms": [
+      462.6,
+      404.3,
+      416.4,
+      419.8,
+      423.7
+     ],
+     "ping_median_ms": 419.8,
+     "peak_mib": 102.7,
+     "attempts_total": 129493,
+     "revenue_kopecks_total": 3397702100
+    }
+   ]
+  },
+  {
+   "period": "91 дн.",
+   "first": "2025-04-30",
+   "last": "2025-07-29",
+   "results": [
+    {
+     "db": "postgres",
+     "first": "2025-04-30",
+     "last": "2025-07-29",
+     "repeats": 5,
+     "rows": 91,
+     "warmup_rows": 91,
+     "times_ms": [
+      941.0,
+      964.0,
+      891.0,
+      920.6,
+      1332.9
+     ],
+     "median_ms": 941.0,
+     "ping_ms": [
+      466.1,
+      473.0,
+      450.8,
+      516.7,
+      400.8
+     ],
+     "ping_median_ms": 466.1,
+     "peak_mib": 108.5,
+     "attempts_total": 410821,
+     "revenue_kopecks_total": 10787010800
+    },
+    {
+     "db": "clickhouse",
+     "first": "2025-04-30",
+     "last": "2025-07-29",
+     "repeats": 5,
+     "rows": 91,
+     "warmup_rows": 91,
+     "times_ms": [
+      464.2,
+      455.6,
+      476.1,
+      472.1,
+      478.3
+     ],
+     "median_ms": 472.1,
+     "ping_ms": [
+      405.7,
+      463.5,
+      428.7,
+      499.8,
+      430.2
+     ],
+     "ping_median_ms": 430.2,
+     "peak_mib": 103.5,
+     "attempts_total": 410821,
+     "revenue_kopecks_total": 10787010800
+    }
+   ]
+  },
+  {
+   "period": "365 дн.",
+   "first": "2025-04-30",
+   "last": "2026-04-29",
+   "results": [
+    {
+     "db": "postgres",
+     "first": "2025-04-30",
+     "last": "2026-04-29",
+     "repeats": 5,
+     "rows": 363,
+     "warmup_rows": 363,
+     "times_ms": [
+      2614.3,
+      2420.7,
+      2470.1,
+      2564.5,
+      2909.4
+     ],
+     "median_ms": 2564.5,
+     "ping_ms": [
+      436.3,
+      408.5,
+      408.9,
+      408.5,
+      391.7
+     ],
+     "ping_median_ms": 408.5,
+     "peak_mib": 109.1,
+     "attempts_total": 1924586,
+     "revenue_kopecks_total": 52199735300
+    },
+    {
+     "db": "clickhouse",
+     "first": "2025-04-30",
+     "last": "2026-04-29",
+     "repeats": 5,
+     "rows": 363,
+     "warmup_rows": 363,
+     "times_ms": [
+      616.6,
+      594.7,
+      741.1,
+      588.8,
+      594.7
+     ],
+     "median_ms": 594.7,
+     "ping_ms": [
+      459.3,
+      404.4,
+      415.8,
+      410.4,
+      499.9
+     ],
+     "ping_median_ms": 415.8,
+     "peak_mib": 103.4,
+     "attempts_total": 1924586,
+     "revenue_kopecks_total": 52199735300
+    }
+   ]
+  },
+  {
+   "period": "все данные",
+   "first": "2025-01-06",
+   "last": "2026-08-30",
+   "results": [
+    {
+     "db": "postgres",
+     "first": "2025-01-06",
+     "last": "2026-08-30",
+     "repeats": 5,
+     "rows": 600,
+     "warmup_rows": 600,
+     "times_ms": [
+      3204.7,
+      3311.1,
+      3163.5,
+      3212.3,
+      3655.7
+     ],
+     "median_ms": 3212.3,
+     "ping_ms": [
+      423.1,
+      394.2,
+      399.4,
+      402.6,
+      385.9
+     ],
+     "ping_median_ms": 399.4,
+     "peak_mib": 109.1,
+     "attempts_total": 3147409,
+     "revenue_kopecks_total": 88073756500
+    },
+    {
+     "db": "clickhouse",
+     "first": "2025-01-06",
+     "last": "2026-08-30",
+     "repeats": 5,
+     "rows": 600,
+     "warmup_rows": 600,
+     "times_ms": [
+      775.8,
+      710.2,
+      720.3,
+      720.6,
+      663.6
+     ],
+     "median_ms": 720.3,
+     "ping_ms": [
+      461.9,
+      421.3,
+      417.6,
+      420.4,
+      484.4
+     ],
+     "ping_median_ms": 421.3,
+     "peak_mib": 103.7,
+     "attempts_total": 3147409,
+     "revenue_kopecks_total": 88073756500
+    }
+   ]
+  }
+ ]
+}
